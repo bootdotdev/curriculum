@@ -19,7 +19,7 @@ _wip/planned_
 | Learn Data Structures and Algorithms 2 | [Python](https://www.boot.dev/courses/learn-data-structures-and-algorithms-python-2) |
 | Build a Maze Solver                    | [Python](https://www.boot.dev/courses/build-maze-solver-python)                      |
 | Learn Retrieval Augmented Generation   | [Python](https://www.boot.dev/courses/learn-retrieval-augmented-generation)          |
-| Learn C                                | C                                                                                    |
+| Learn C                                | [C](https://www.boot.dev/courses/learn-c)                                            |
 | Learn Memory Management                | [C](https://www.boot.dev/courses/learn-memory-management-c)                          |
 | Learn Assembly                         | ARM                                                                                  |
 | Learn Go                               | [Go](https://www.boot.dev/courses/learn-golang)                                      |
