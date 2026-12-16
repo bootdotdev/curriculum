@@ -6,7 +6,7 @@ _wip/planned_
 
 | Course Name                          | Links                                                                           |
 | ------------------------------------ | ------------------------------------------------------------------------------- |
-| Learn AI Coding for Beginners        | Python + OpenCode                                                               |
+| Learn AI Coding for Beginners        | Python + ???                                                                    |
 | Learn Python for Beginners           | [Python](https://www.boot.dev/courses/learn-python-beginners)                   |
 | Learn Object Oriented Programming    | [Python](https://www.boot.dev/courses/learn-object-oriented-programming-python) |
 | Learn LLMs                           | Python                                                                          |
